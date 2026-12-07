@@ -292,7 +292,7 @@
           <dl class="hero-numbers">
             <div><dt>社区参与账号</dt><dd>164</dd></div>
             <div><dt>合入贡献者</dt><dd>105</dd></div>
-            <div><dt>行业有效代码</dt><dd>58.88<small>万行</small></dd></div>
+            <div><dt>主干分支代码</dt><dd>161.83<small>万行</small></dd></div>
           </dl>
           <div class="hero-actions">
             <a class="primary" href="#data">查看贡献数据 <span aria-hidden="true">↓</span></a>
@@ -422,7 +422,7 @@
               <tfoot><tr><th scope="row">8 个行业合计</th><td>416,734</td><td>172,047</td><td>5,775</td><td>113,052</td></tr></tfoot>
             </table>
           </div>
-          <p class="hint" id="composition-hint">行业源码与测试合计 588,781 行，对应总览的行业有效代码。负数表示净减少。</p>
+          <p class="hint" id="composition-hint">行业源码与测试合计 588,781 行，对应「行业开发分支统计」的有效代码合计。负数表示净减少。</p>
         </section>
         <p class="hint"><strong><code>0.1.1</code> 版本分支</strong> 按同一基线口径统计，净增量为源码 0 行、测试 0 行、配置 0 行、文档 0 行。</p>
         <p class="hint"><strong><code>v0.1.4-rc1</code> 版本分支</strong> 按同一基线口径统计，净增量为源码 0 行、测试 0 行、配置 0 行、文档 0 行。</p>
@@ -479,7 +479,7 @@
           <li><strong>配置行</strong>按文件用途估算，计入 YAML、TOML、Maven 描述文件、依赖清单及可识别的 JSON 或 XML 配置。排除样本数据、预置数据和依赖锁文件。</li>
           <li><strong>文档行</strong>按文件用途估算，计入 Markdown、reStructuredText、AsciiDoc 和可识别的说明文本，例如 README、许可证和第三方软件声明。</li>
         </ul>
-        <p class="hint">common 展示完整存量。行业分支和版本分支剔除 <code>common/</code> 后，与各自的 main 共同祖先比较净增量。行业源码行加测试行对应总览的行业有效代码。配置和文档基于已计数的文件，尚未逐一核验换路径后的原样复制和未被 cloc 计数的文件。</p>
+        <p class="hint">common 展示完整存量。行业分支和版本分支剔除 <code>common/</code> 后，与各自的 main 共同祖先比较净增量。行业有效代码为行业分支源码行与测试行之和。配置和文档基于已计数的文件，尚未逐一核验换路径后的原样复制和未被 cloc 计数的文件。</p>
       </details>
       <section class="panel common-delivery" id="common-delivery" aria-labelledby="common-delivery-title">
         <header class="common-delivery-header">

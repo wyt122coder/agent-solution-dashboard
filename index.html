@@ -77,7 +77,7 @@
   .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 13px 19px; margin-top: 37px; }
   .primary { display: inline-flex; align-items: center; gap: 18px; justify-content: center; background: #bfdfff; color: #071b37; padding: 11px 17px; border: 1px solid #d2eaff; border-radius: 7px; font-weight: 660; font-size: 14px; }
   .primary:hover { background: #def0ff; }
-  .snapshot { color: #c3c4e0; font-size: 12px; white-space: nowrap; }
+  .snapshot { color: #c3c4e0; font-size: 12px; white-space: normal; }
   .support { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, .75fr) minmax(0, .9fr) minmax(0, 1.18fr) minmax(0, 1.32fr); padding-block: 25px 29px; margin-bottom: 35px; border-block: 1px solid #d1ccff34; background: linear-gradient(90deg, #17173746, #34305735); }
   .support > div { padding-inline: clamp(12px, 2.3vw, 34px); }
   .support > div + div { border-inline-start: 1px solid #d1ccff34; }
@@ -296,7 +296,7 @@
           </dl>
           <div class="hero-actions">
             <a class="primary" href="#data">查看贡献数据 <span aria-hidden="true">↓</span></a>
-            <time class="snapshot" datetime="2026-12-11T10:59:58+08:00">数据截至 2026-12-11 10:59</time>
+            <time class="snapshot" datetime="2026-12-22T15:03:20+08:00">代码截至 2026-12-22 15:03 · 协作截至 2026-12-11 10:59</time>
           </div>
         </div>
       </div>
@@ -305,7 +305,7 @@
         <div><dt>Issue</dt><dd>1,140<small>开放 125</small></dd></div>
         <div><dt>协作讨论</dt><dd>639<small>行内评论 82</small></dd></div>
         <div><dt>行业方向</dt><dd>8<small>制造、石油化工、冶金、电力、交通运输、科研、公共事业、金融</small></dd></div>
-        <div><dt>远端分支</dt><dd>16<small>主干分支main、通用开发分支common、行业开发分支8个<span class="support-note">另有 3 个版本分支、3 个其他分支</span></small></dd></div>
+        <div><dt>远端分支</dt><dd>18<small>主干分支main、通用开发分支common、行业开发分支8个<span class="support-note">另有 3 个版本分支、5 个其他分支</span></small></dd></div>
       </dl>
     </div>
   </section>
@@ -314,8 +314,9 @@
     <div class="wrap">
       <div class="data-head">
         <h2 id="data-title">贡献数据</h2>
-        <time datetime="2026-12-11T10:59:58+08:00">统计快照 · 2026-12-11 10:59（北京时间）</time>
+        <time datetime="2026-12-22T15:03:20+08:00">统计快照 · 代码 2026-12-22 15:03 / 协作 2026-12-11 10:59（北京时间）</time>
       </div>
+        <p class="hint" id="collaboration-snapshot-note">AtomGit 公共 API 暂时限流。PR、Issue、参与账号、评审讨论与贡献者榜单暂保留上次快照，行业协作合计采用该快照的分支范围。新分支尚未核验的指标显示为 —。</p>
       <section class="panel" id="branches" aria-labelledby="branches-title">
         <div class="panel-heading">
           <h3 id="branches-title">基础分支统计</h3>
@@ -333,8 +334,8 @@
           <table class="comparison-table" id="base-table">
             <thead><tr><th scope="col">分支</th><th scope="col" data-column="code">源代码存量（万行）</th><th scope="col" data-column="opened">PR 提交</th><th scope="col" data-column="merged">PR 合入</th><th scope="col" data-column="issues">关联 Issue</th><th scope="col" data-column="authors">PR 发起账号</th></tr></thead>
             <tbody>
-              <tr><th scope="row">main<span class="branch-id">主干分支</span></th><td>161.8879</td><td>98</td><td>33</td><td>21</td><td>35</td></tr>
-              <tr><th scope="row">common<span class="branch-id">通用开发分支</span></th><td>176.1684</td><td>1,343</td><td>1,129</td><td>602</td><td>91</td></tr>
+              <tr><th scope="row">main<span class="branch-id">主干分支</span></th><td>161.8924</td><td>98</td><td>33</td><td>21</td><td>35</td></tr>
+              <tr><th scope="row">common<span class="branch-id">通用开发分支</span></th><td>183.6610</td><td>1,343</td><td>1,129</td><td>602</td><td>91</td></tr>
             </tbody>
           </table>
         </div>
@@ -362,16 +363,16 @@
           <table class="comparison-table" id="industry-table">
             <thead><tr><th scope="col">行业 / 分支</th><th scope="col" data-column="code">有效代码（万行）</th><th scope="col" data-column="opened">PR 提交</th><th scope="col" data-column="merged">PR 合入</th><th scope="col" data-column="issues">关联 Issue</th><th scope="col" data-column="authors">PR 发起账号</th></tr></thead>
             <tbody>
-              <tr><th scope="row">制造<span class="branch-id">manufacturing</span></th><td>34.8484</td><td>9</td><td>7</td><td>0</td><td>3</td></tr>
-              <tr><th scope="row">石油化工<span class="branch-id">oil-chem</span></th><td>6.7827</td><td>39</td><td>20</td><td>0</td><td>11</td></tr>
+              <tr><th scope="row">制造<span class="branch-id">manufacturing</span></th><td>37.1079</td><td>9</td><td>7</td><td>0</td><td>3</td></tr>
+              <tr><th scope="row">石油化工<span class="branch-id">oil-chem</span></th><td>40.4176</td><td>39</td><td>20</td><td>0</td><td>11</td></tr>
               <tr><th scope="row">冶金<span class="branch-id">metallurgy</span></th><td>14.0032</td><td>5</td><td>5</td><td>0</td><td>2</td></tr>
               <tr><th scope="row">电力<span class="branch-id">electric</span></th><td>1.8854</td><td>54</td><td>38</td><td>0</td><td>15</td></tr>
-              <tr><th scope="row">交通运输<span class="branch-id">transportation</span></th><td>3.5736</td><td>18</td><td>9</td><td>2</td><td>7</td></tr>
-              <tr><th scope="row">科研<span class="branch-id">pub-ai4s</span></th><td>0.5503</td><td>4</td><td>2</td><td>0</td><td>3</td></tr>
-              <tr><th scope="row">公共事业<span class="branch-id">pub-gov</span></th><td>0.0000</td><td>7</td><td>2</td><td>3</td><td>2</td></tr>
-              <tr><th scope="row">金融<span class="branch-id">finance</span></th><td>0.0000</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><th scope="row">交通运输<span class="branch-id">transportation</span></th><td>16.0172</td><td>18</td><td>9</td><td>2</td><td>7</td></tr>
+              <tr><th scope="row">科研<span class="branch-id">pub-ai4s</span></th><td>10.5625</td><td>4</td><td>2</td><td>0</td><td>3</td></tr>
+              <tr><th scope="row">公共事业<span class="branch-id">pub-gov</span></th><td>3.7668</td><td>7</td><td>2</td><td>3</td><td>2</td></tr>
+              <tr><th scope="row">金融<span class="branch-id">finance/develop</span></th><td>2.8731</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
             </tbody>
-            <tfoot><tr><th scope="row">行业合计</th><td>61.6436</td><td>136</td><td>83</td><td>5</td><td>41</td></tr></tfoot>
+            <tfoot><tr><th scope="row">行业合计</th><td>126.6337</td><td>136</td><td>83</td><td>5</td><td>41</td></tr></tfoot>
           </table>
         </div>
         <p class="hint">行业有效代码以各分支与 main 的共同祖先为基线，剔除 <code>common/</code> 后统计源码净增量。关联 Issue 按正式关联归属。PR 发起账号按分支去重。行业合计对关联 Issue 和发起账号统一去重。</p>
@@ -388,10 +389,10 @@
             <p>完整存量</p>
           </div>
           <dl>
-            <div><dt>源码行</dt><dd>1,012,397</dd></div>
-            <div><dt>测试行</dt><dd>749,287</dd></div>
-            <div><dt>配置行（估算）</dt><dd>35,086</dd></div>
-            <div><dt>文档行（估算）</dt><dd>110,542</dd></div>
+            <div><dt>源码行</dt><dd>1,049,886</dd></div>
+            <div><dt>测试行</dt><dd>786,724</dd></div>
+            <div><dt>配置行（估算）</dt><dd>36,564</dd></div>
+            <div><dt>文档行（估算）</dt><dd>110,872</dd></div>
           </dl>
         </section>
         <section id="composition-net" aria-labelledby="composition-net-title">
@@ -410,19 +411,19 @@
             <table class="comparison-table composition-table" id="composition-table" aria-describedby="composition-hint">
               <thead><tr><th scope="col">行业 / 分支</th><th scope="col" data-column="source">源码行</th><th scope="col" data-column="tests">测试行</th><th scope="col" data-column="config">配置行（估算）</th><th scope="col" data-column="docs">文档行（估算）</th></tr></thead>
               <tbody>
-                <tr><th scope="row">制造<span class="branch-id">manufacturing</span></th><td>204,733</td><td>143,751</td><td>1,544</td><td>52,884</td></tr>
-                <tr><th scope="row">石油化工<span class="branch-id">oil-chem</span></th><td>61,480</td><td>6,347</td><td>1,411</td><td>6,243</td></tr>
+                <tr><th scope="row">制造<span class="branch-id">manufacturing</span></th><td>223,205</td><td>147,874</td><td>1,699</td><td>53,536</td></tr>
+                <tr><th scope="row">石油化工<span class="branch-id">oil-chem</span></th><td>396,542</td><td>7,634</td><td>3,816</td><td>10,005</td></tr>
                 <tr><th scope="row">冶金<span class="branch-id">metallurgy</span></th><td>121,206</td><td>18,826</td><td>2,281</td><td>41,190</td></tr>
                 <tr><th scope="row">电力<span class="branch-id">electric</span></th><td>16,378</td><td>2,476</td><td>283</td><td>10,037</td></tr>
-                <tr><th scope="row">交通运输<span class="branch-id">transportation</span></th><td>35,308</td><td>428</td><td>68</td><td>1,823</td></tr>
-                <tr><th scope="row">科研<span class="branch-id">pub-ai4s</span></th><td>5,284</td><td>219</td><td>192</td><td>1,259</td></tr>
-                <tr><th scope="row">公共事业<span class="branch-id">pub-gov</span></th><td>0</td><td>0</td><td>−3</td><td>270</td></tr>
-                <tr><th scope="row">金融<span class="branch-id">finance</span></th><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+                <tr><th scope="row">交通运输<span class="branch-id">transportation</span></th><td>114,685</td><td>45,487</td><td>1,422</td><td>2,299</td></tr>
+                <tr><th scope="row">科研<span class="branch-id">pub-ai4s</span></th><td>91,785</td><td>13,840</td><td>2,609</td><td>6,965</td></tr>
+                <tr><th scope="row">公共事业<span class="branch-id">pub-gov</span></th><td>28,648</td><td>9,020</td><td>369</td><td>6,681</td></tr>
+                <tr><th scope="row">金融<span class="branch-id">finance/develop</span></th><td>24,084</td><td>4,647</td><td>1,180</td><td>8,550</td></tr>
               </tbody>
-              <tfoot><tr><th scope="row">8 个行业合计</th><td>444,389</td><td>172,047</td><td>5,776</td><td>113,706</td></tr></tfoot>
+              <tfoot><tr><th scope="row">8 个行业合计</th><td>1,016,533</td><td>249,804</td><td>13,659</td><td>139,263</td></tr></tfoot>
             </table>
           </div>
-          <p class="hint" id="composition-hint">行业源码与测试合计 616,436 行，对应「行业开发分支统计」的有效代码合计。负数表示净减少。</p>
+          <p class="hint" id="composition-hint">行业源码与测试合计 1,266,337 行，对应「行业开发分支统计」的有效代码合计。负数表示净减少。</p>
         </section>
         <p class="hint"><strong><code>0.1.1</code> 版本分支</strong> 按同一基线口径统计，净增量为源码 0 行、测试 0 行、配置 0 行、文档 0 行。</p>
         <p class="hint"><strong><code>v0.1.4-rc1</code> 版本分支</strong> 按同一基线口径统计，净增量为源码 0 行、测试 0 行、配置 0 行、文档 0 行。</p>
@@ -445,7 +446,7 @@
             <button type="button" data-branch="transportation" aria-controls="contributor-table" aria-pressed="false">交通运输</button>
             <button type="button" data-branch="pub-ai4s" aria-controls="contributor-table" aria-pressed="false">科研</button>
             <button type="button" data-branch="pub-gov" aria-controls="contributor-table" aria-pressed="false">公共事业</button>
-            <button type="button" data-branch="finance" aria-controls="contributor-table" aria-pressed="false">金融</button>
+            <button type="button" data-branch="finance/develop" aria-controls="contributor-table" aria-pressed="false">金融</button>
             <button type="button" data-branch="0.1.1" aria-controls="contributor-table" aria-pressed="false">版本 · 0.1.1</button>
             <button type="button" data-branch="v0.1.4-rc1" aria-controls="contributor-table" aria-pressed="false">版本 · v0.1.4-rc1</button>
             <button type="button" data-branch="v0.1.4-rc2" aria-controls="contributor-table" aria-pressed="false">版本 · v0.1.4-rc2</button>
@@ -467,7 +468,7 @@
         <ul>
           <li>社区参与账号按观测到的 PR、Issue 和非机器人 PR 评论账号去重。合入贡献者为至少有一个 PR 已合入的账号。</li>
           <li>协作讨论统计非作者、非已确认机器人账号的 PR 评论，其中 82 条为行内评论。</li>
-          <li>PR 按目标分支归属，发起账号按分支去重。全仓 PR 含 28 个目标分支当前已不在远端的 PR。Issue 按有记录的正式关联归属，0 表示未记录到关联。</li>
+          <li>PR 按目标分支归属，发起账号按分支去重。全仓 PR 含 28 个目标分支在协作数据快照时已不在远端的 PR。Issue 按有记录的正式关联归属，0 表示未记录到关联。</li>
           <li>代码量按源代码行统计。行业净增扣除共同基线继承代码与同内容复制，删除冲减净增。1 万行等于 10,000 行。</li>
           <li>分支贡献者按 PR 目标分支和 AtomGit 发起账号统计，所有状态的 PR 都计入提交数。账号在各分支内独立统计。</li>
         </ul>
@@ -828,7 +829,7 @@
   "transportation": {"accountCount": 7, "submittedCount": 18, "top": [{"login": "guoshuo0828", "name": "guoshuo0828", "authorId": 7814509, "submitted": 7}, {"login": "gcw_VD2grthZ", "name": "baozhe", "authorId": 10089495, "submitted": 3}, {"login": "shangyexin00572715", "name": "shangyexin00572715", "authorId": 7112162, "submitted": 3}, {"login": "xyn320382", "name": "xuyanan0619", "authorId": 6609839, "submitted": 2}, {"login": "baixinbs", "name": "baixinbs", "authorId": 911690, "submitted": 1}, {"login": "qq_42832734", "name": "dlbben", "authorId": 322112, "submitted": 1}, {"login": "yougq", "name": "youguoqing", "authorId": 9876688, "submitted": 1}]},
   "pub-ai4s": {"accountCount": 3, "submittedCount": 4, "top": [{"login": "ww0205", "name": "ww0205", "authorId": 10640710, "submitted": 2}, {"login": "gcw_8EkgHHri", "name": "junyu_zh", "authorId": 9299398, "submitted": 1}, {"login": "guanwenting", "name": "guanwenting", "authorId": 9895486, "submitted": 1}]},
   "pub-gov": {"accountCount": 2, "submittedCount": 7, "top": [{"login": "weixin_64674548", "name": "liukan", "authorId": 2024371, "submitted": 6}, {"login": "xiaoxixi11", "name": "zhouweihua", "authorId": 7972241, "submitted": 1}]},
-  "finance": {"accountCount": 0, "submittedCount": 0, "top": []},
+  "finance/develop": {"accountCount": null, "submittedCount": null, "top": []},
   "0.1.1": {"accountCount": 4, "submittedCount": 14, "top": [{"login": "nickylba", "name": "nickylba_liubin", "authorId": 6532407, "submitted": 7}, {"login": "wyt122", "name": "wangyuting", "authorId": 6926573, "submitted": 4}, {"login": "zcnyq", "name": "zcnyq", "authorId": 11030984, "submitted": 2}, {"login": "yougq", "name": "youguoqing", "authorId": 9876688, "submitted": 1}]},
   "v0.1.4-rc1": {"accountCount": 0, "submittedCount": 0, "top": []},
   "v0.1.4-rc2": {"accountCount": 0, "submittedCount": 0, "top": []}
@@ -874,7 +875,7 @@
     function render(button, announce = false) {
       const metric = button.dataset.metric;
       const active = headers.findIndex(header => header.dataset.column === metric);
-      const values = rows.map(row => row.values[active]);
+      const values = rows.map(row => row.values[active]).filter(Number.isFinite);
       const minimum = Math.min(0, ...values);
       const maximum = Math.max(0, ...values);
       const range = maximum - minimum || 1;
@@ -886,13 +887,13 @@
           const label = row.labels[index];
           const selected = index === active;
           cell.classList.toggle('selected', selected);
-          if (selected) cell.replaceChildren(renderMeter(label, value, minimum, range));
+          if (selected && Number.isFinite(value)) cell.replaceChildren(renderMeter(label, value, minimum, range));
           else cell.textContent = label;
         });
       }
 
       if (ranked) {
-        const sorted = [...rows].sort((a, b) => b.values[active] - a.values[active]);
+        const sorted = [...rows].sort((a, b) => (Number.isFinite(b.values[active]) ? b.values[active] : -Infinity) - (Number.isFinite(a.values[active]) ? a.values[active] : -Infinity));
         body.replaceChildren(...sorted.map(row => row.node));
       }
       headers.forEach((header, index) => {
@@ -937,7 +938,14 @@
 
   function renderContributors(selected) {
     const branch = selected.dataset.branch;
-    const { accountCount, submittedCount, top } = rankingData[branch];
+    const data = rankingData[branch];
+    if (data.accountCount === null) {
+      for (const button of branchButtons) button.setAttribute('aria-pressed', String(button === selected));
+      rankSummary.textContent = branch + ' · 此分支协作数据暂未同步';
+      rankRows.replaceChildren();
+      return;
+    }
+    const { accountCount, submittedCount, top } = data;
     const maximum = top[0]?.submitted || 1;
     for (const button of branchButtons) button.setAttribute('aria-pressed', String(button === selected));
     rankSummary.textContent = `${branch} · 显示 ${top.length} 个账号 · 分支共 ${accountCount} 个账号、${submittedCount} 个 PR`;
